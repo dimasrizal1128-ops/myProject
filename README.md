@@ -1,45 +1,91 @@
-# How to Use
+# 🖥️ MiOS v1.0.0
 
-1. **Initialize the Mode (Host)**
-Run `import intranet` once to import library
-   ```python
-   import intranet
-   ```
-   Run `intranet.setMode(name, password)` once to create the network settings and device list.
-   ```python
-   intranet.setMode("MyNetwork", "12345")
-   ```
+```text
+                      ▄▄░▀▀▄                             
+                      █  ▓█                              
+  ▀▄▄▄▄▄▄▄▀▄▄▄▄▄▄▀    █░░▀█    ▀▄▄▄▄▄▄▄▀     ▄▀▀█▀▀█▀▄▄  
+ ██▓██▀██▓██▒███▓██    ▀▀▀    ██▓██▀██▓██   █ ░▒█  ▒█▓█░ 
+█▓▒▓ ▌ ▐ ▓▒▓█▌▐ ▓▒▓█ ▀█▒▓▒█▀ █▓▒▓     ▓▒▓█ █▒░▒░░  ▀░▀▀▀ 
+█▒░▒▓   ▓▒░▒█  ▓▒░▒█  █▓█▓░  █▒░▒▓   ▓▒░▒█   ▀▀▀▀▀▄▄▄▄▄  
+█░ ░▓   ▓░ ░█  ▓░ ░█  █ ░ ▒  █░ ░▓   ▓░ ░█  ▄▄▄▄▄  ▐░▓█▓█
+██ ░░   ░░ ██  ░░ ██  █░▒░▓   █ ░▒ ▄ ▒░ █  ▐▓▒░░▒▄ ▄▒░ █▀
+▄▄▀▄▄   ▄▄▀▄▄  ▄▄▀▄▄ ▄█■▀▀ ▄   ▀▄▄▄■▄▄▄▀     ▀▀▀▀▄▄▄▄▀   
+```
 
-3. **Set the Gateway File (Optional)**
-   Use `intranet.gateaway(FileGateaway)` to set a `.txt` or `.json` file as the main data gateway, and read it with `runGate()`.
-   ```python
-   intranet.gateaway("gateway.txt")
-   data = intranet.runGate()
-   ```
+> Hello! I am a developer from Indonesia. Try my lightweight text-based OS simulator project built from scratch in Python! Sorry, I'm still a beginner—I hope you like it!
 
-4. **Connect Devices**
-   Connect up to 3 devices/files to the network using `intranet.connect(nameWifi, password, NameDevices)`.
-   ```python
-   intranet.connect("MyNetwork", "12345", "Device1")
-   intranet.connect("MyNetwork", "12345", "Device2")
-   ```
+---
 
-5. **Pair Two Devices**
-   Link two connected devices using `print(intranet.pair(name, device, targetpair)`. It will generate a secret pairing code.
-   ```python
-   print(intranet.pair("MyNetwork", "Device1", "Device2"))
-   # Output: success!please run command runPair <code_number>
-   ```
+## 🇬🇧 English Documentation
 
-6. **Send and Read Data**
-   Use the pairing code to send text data with `intranet.runpair(code, data)` and receive it from another file with `readData(code)`.
-   ```python
-   # Sender file
-   intranet.runpair(1234, "Hello from Device1!")
+### ✨ Key Features
+* **Virtual File System (`Disk.VhdskJ`)**: Stores virtual directories, files, shortcuts, and system configurations persistently in JSON format.
+* **Smart File Overwrite**: Writing to an existing filename (`write`) automatically replaces the old content cleanly without creating duplicate files.
+* **Built-in Registry Editor (`regedit`)**: Allows live inspection and modification of core system keys and directory paths.
+* **Self-Healing BSOD (Auto-Recovery)**: If a fatal error or registry corruption occurs (`BlackScreenOfDeath`), the OS automatically formats and restores its system state from `kernel.py` without crashing out to Windows CMD.
+* **External App Installer (`install`)**: Supports installing and running external `.py` scripts via `.json` manifests with custom terminal shortcuts.
+* **Password Protection**: Built-in user login authentication (`passwd`).
 
-   # Receiver file
-   message = intranet.readData(1234)
-   print(message)
-   ```
-   i from indonesian!
-   try my project!
+### 🚀 How to Run
+1. **Using the Standalone Executable (Windows)**
+   * Download `MiOS.exe` from the `dist/` folder (or the **Releases** page).
+   * Double-click `MiOS.exe` to boot. *(Note: If Windows SmartScreen appears, click **More info** → **Run anyway**).*
+   * On first boot, leave the **password** blank and press **Enter**.
+2. **Running from Python Source Code**
+   * Ensure `main.py` and `kernel.py` are in the same folder, then run:
+     ```bash
+     python main.py
+     ```
+
+### ⌨️ Available Commands
+
+| Command | Description | Example |
+| :--- | :--- | :--- |
+| `help` | Display all available system commands | `help` |
+| `write <TEXT> <FILENAME>` | Create a new file or overwrite an existing file | `write Hello World note.txt` |
+| `cat <FILENAME>` | Read and display the content of a file | `cat note.txt` |
+| `mkdir <FOLDERNAME>` | Create a new directory inside the current path | `mkdir docs` |
+| `cd <FULL_PATH>` | Navigate to another directory | `cd /home/etc/App` |
+| `passwd <NEW_PASSWORD>` | Set or change the system login password | `passwd 1234` |
+| `install <FILE.json>` | Install an external Python application and set a shortcut | `install calc.json` |
+| `<shortcutName>` | Launch an installed application using its shortcut | `calc` |
+| `regedit` | Open the system registry editor *(Advanced / Dangerous)* | `regedit` |
+| `clear` | Clear the terminal screen | `clear` |
+| `exit` | Shut down and exit MiOS | `exit` |
+
+---
+
+## 🇮🇩 Dokumentasi Bahasa Indonesia
+
+### ✨ Fitur Utama
+* **Sistem File Virtual (`Disk.VhdskJ`)**: Menyimpan direktori, file virtual, *shortcut*, dan pengaturan sistem secara permanen.
+* **Timpa File Otomatis (*Overwrite*)**: Menulis ke nama file yang sudah ada menggunakan `write` akan langsung menimpa isi lama tanpa membuat file ganda.
+* **Editor Registri Bawaan (`regedit`)**: Memungkinkan melihat dan mengubah kunci sistem serta jalur direktori secara langsung.
+* **BSOD Pemulihan Otomatis (*Self-Healing*)**: Jika terjadi kerusakan registri atau error fatal (`BlackScreenOfDeath`), sistem otomatis memformat ulang dan memulihkan kondisi pabrik dari `kernel.py` tanpa keluar ke CMD Windows.
+* **Pemasang Aplikasi Eksternal (`install`)**: Mendukung instalasi skrip `.py` eksternal melalui file konfigurasi `.json` lengkap dengan *shortcut* perintahnya.
+* **Keamanan Password**: Sistem login pengguna bawaan (`passwd`).
+
+### 🚀 Cara Menjalankan
+1. **Menggunakan File `.exe` Mandiri (Windows)**
+   * Unduh `MiOS.exe` dari folder `dist/` (atau halaman **Releases**).
+   * Klik dua kali `MiOS.exe` untuk booting. *(Catatan: Jika muncul peringatan Windows SmartScreen, klik **More info** → **Run anyway**).*
+   * Saat pertama kali masuk, kosongkan bagian **password** dan langsung tekan **Enter**.
+2. **Menjalankan Langsung dari Kode Python**
+   * Pastikan `main.py` dan `kernel.py` berada di satu folder, lalu jalankan:
+     ```bash
+     python main.py
+     ```
+
+---
+
+### 📂 Project Structure
+* `main.py` — Core OS shell, command parser, and BSOD recovery loop.
+* `kernel.py` — System firmware, ASCII boot logo, and factory default backup.
+* `dist/MiOS.exe` — Compiled standalone Windows executable.
+## 📸 Screenshots
+
+### Boot Screen & Terminal
+![MiOS Boot and Terminal](screenshots/preview.png)
+
+### Self-Healing BlackScreenOfDeath
+![MiOS Auto-Recovery BSOD](screenshots/bsod.png)
