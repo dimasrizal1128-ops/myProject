@@ -24,7 +24,7 @@
 * **Built-in Registry Editor (`regedit`)**: Allows live inspection and modification of core system keys and directory paths.
 * **Self-Healing BSOD (Auto-Recovery)**: If a fatal error or registry corruption occurs (`BlackScreenOfDeath`), the OS automatically formats and restores its system state from `kernel.py` without crashing out to Windows CMD.
 * **External App Installer (`install`)**: Supports installing and running external `.py` scripts via `.json` manifests with custom terminal shortcuts.
-* **Password Protection**: Built-in user login authentication (`passwd`).
+* **Password Protection**: Built-in user login authentication (`passwd`),For new users, there is no password; just type anything or simply press Enter!.
 
 ### 🚀 How to Run
 1. **Using the Standalone Executable (Windows)**
