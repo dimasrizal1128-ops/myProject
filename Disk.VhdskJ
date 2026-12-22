@@ -1,1 +1,0 @@
-{"l": [], "Shortcut": [], "directory": [{"position": "/home/etc/User", "file": [{"name": "hal.txt", "data": "HELLO"}]}, {"position": "/home/etc/App", "file": []}, {"position": "/system/config/User", "file": [{"name": "system.config.password.ini", "data": null}, {"name": "system.config.directory.default.ini", "data": "/home/etc/User"}]}]}
