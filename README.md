@@ -1,4 +1,4 @@
-# 🖥️ MiOS v1.0.0
+##HELLO!
 
 ```text
                       ▄▄░▀▀▄                             
@@ -33,6 +33,7 @@
    * On first boot, leave the **password** blank and press **Enter**.
 2. **Running from Python Source Code**
    * Ensure `main.py` and `kernel.py` are in the same folder, then run:
+   * And please use Windows! Our `os.system` feature still relies on `cls`!
      ```bash
      python main.py
      ```
@@ -52,6 +53,9 @@
 | `regedit` | Open the system registry editor *(Advanced / Dangerous)* | `regedit` |
 | `clear` | Clear the terminal screen | `clear` |
 | `exit` | Shut down and exit MiOS | `exit` |
+> [!WARNING]
+> **PLEASE DO NOT EDIT ANYTHING IN `regedit`, OR YOUR ENTIRE APPLICATION DATA WILL BE LOST!**
+
 
 ---
 
@@ -64,6 +68,8 @@
 * **BSOD Pemulihan Otomatis (*Self-Healing*)**: Jika terjadi kerusakan registri atau error fatal (`BlackScreenOfDeath`), sistem otomatis memformat ulang dan memulihkan kondisi pabrik dari `kernel.py` tanpa keluar ke CMD Windows.
 * **Pemasang Aplikasi Eksternal (`install`)**: Mendukung instalasi skrip `.py` eksternal melalui file konfigurasi `.json` lengkap dengan *shortcut* perintahnya.
 * **Keamanan Password**: Sistem login pengguna bawaan (`passwd`).untuk baru,tidak ada password,ketik apapun atau tekan enter saja!.
+* > [!WARNING]
+> **dan tolong JANGAN MENGEDIT APAPUN DI `regedit` DARIPADA SELURUH DATA APLIKASI ITU HILANG**
 
 ### 🚀 Cara Menjalankan
 1. **Menggunakan File `.exe` Mandiri (Windows)**
