@@ -24,7 +24,7 @@
 * **Built-in Registry Editor (`regedit`)**: Allows live inspection and modification of core system keys and directory paths.
 * **Self-Healing BSOD (Auto-Recovery)**: If a fatal error or registry corruption occurs (`BlackScreenOfDeath`), the OS automatically formats and restores its system state from `kernel.py` without crashing out to Windows CMD.
 * **External App Installer (`install`)**: Supports installing and running external `.py` scripts via `.json` manifests with custom terminal shortcuts.
-* **Password Protection**: Built-in user login authentication (`passwd`),For new users, there is no password; just type anything or simply press Enter!.
+* **Password Protection**: Built-in user login authentication (`passwd`).For new users, there is no password; just type anything or simply press Enter!.
 
 ### 🚀 How to Run
 1. **Using the Standalone Executable (Windows)**
@@ -63,7 +63,7 @@
 * **Editor Registri Bawaan (`regedit`)**: Memungkinkan melihat dan mengubah kunci sistem serta jalur direktori secara langsung.
 * **BSOD Pemulihan Otomatis (*Self-Healing*)**: Jika terjadi kerusakan registri atau error fatal (`BlackScreenOfDeath`), sistem otomatis memformat ulang dan memulihkan kondisi pabrik dari `kernel.py` tanpa keluar ke CMD Windows.
 * **Pemasang Aplikasi Eksternal (`install`)**: Mendukung instalasi skrip `.py` eksternal melalui file konfigurasi `.json` lengkap dengan *shortcut* perintahnya.
-* **Keamanan Password**: Sistem login pengguna bawaan (`passwd`).
+* **Keamanan Password**: Sistem login pengguna bawaan (`passwd`).untuk baru,tidak ada password,ketik apapun atau tekan enter saja!.
 
 ### 🚀 Cara Menjalankan
 1. **Menggunakan File `.exe` Mandiri (Windows)**
