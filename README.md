@@ -84,8 +84,10 @@
 * `dist/MiOS.exe` — Compiled standalone Windows executable.
 ## 📸 Screenshots
 
-### Boot Screen & Terminal
-![MiOS Boot and Terminal](screenshots/preview.png)
+## 📸 Screenshots
 
-### Self-Healing BlackScreenOfDeath
-![MiOS Auto-Recovery BSOD](screenshots/bsod.png)
+### Preview 1
+![MiOS Preview 1](Cuplikan%20layar%202026-12-22%20145344.png)
+
+### Preview 2
+![MiOS Preview 2](Cuplikan%20layar%202026-12-22%20145444.png)
