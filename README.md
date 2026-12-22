@@ -41,3 +41,5 @@ Run `import intranet` once to import library
    message = intranet.readData(1234)
    print(message)
    ```
+   i from indonesian!
+   try my project!
